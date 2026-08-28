@@ -1,2 +1,4 @@
-streamlit
+filelock
+streamlit-autorefresh
 pandas
+
